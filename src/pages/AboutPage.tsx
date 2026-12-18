@@ -24,11 +24,17 @@ export function AboutPage() {
           </h2>
           <p>
             Robert Usner has made a unique career of merging technical and business innovation to
-            help customers meet their toughest challenges. To further this aim, Usner founded
-            Transform Services LLC in January 2014 — a management consulting and professional
-            services firm specializing in Agile Business, Agile Coaching, Cloud IT and Retail
-            Banking transformation. He works directly with clients on their desired defined outcomes
-            through assessments, analysis, advice and fulfillment.
+            help customers meet their toughest challenges. He recently restarted Transform Services
+            after more than six years at NCR and NCR Voyix during which he was Senior Product Manager
+            for StorePoint and Retalix Fuel and related payments, loyalty and mobile integrations.  
+            Business relationships included SMB and Enterprise retailers as well as major oils and 
+            related suppliers.
+          </p>
+          <p>
+            In its original for, Transform Services LLC was founded in January 2014 to be a management 
+            consulting and professional services firm specializing in Agile Business, Agile Coaching, 
+            Cloud IT and Retail Banking transformation. Usner worked directly with clients on their 
+            desired defined outcomes through assessments, analysis, advice and fulfillment.
           </p>
           <p>
             Previous to founding Transform Services LLC, Usner was Senior Director, Product Owner,
@@ -42,8 +48,8 @@ export function AboutPage() {
           <p>
             A native of Cuyahoga Falls, Ohio, Usner holds an MBA in entrepreneurship and marketing
             from the Weatherhead School of Business at Case Western Reserve University, and a
-            bachelor’s degree in computer science from Kent State University. Usner resides in the
-            Durham, North Carolina area.
+            bachelor’s degree in computer science from Kent State University. Usner resides in
+            Atlanta, Georgia.
           </p>
           <a
             href="https://www.linkedin.com/in/robert-usner-561622/"
