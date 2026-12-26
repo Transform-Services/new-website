@@ -10,7 +10,7 @@ export const NAV = [
     ],
   },
   {
-    label: 'Projects',
+    label: 'Ideas',
     href: '/projects',
     children: [
       { label: 'Ideation Process', href: '/ideation-process' },
