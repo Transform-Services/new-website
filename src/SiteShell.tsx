@@ -47,12 +47,6 @@ function DesktopMenu({ path }: { path: string }) {
           )}
         </div>
       ))}
-      <a
-        href="/news"
-        className="px-4 py-2 text-sm font-medium text-slate-700 hover:text-teal-700 hover:bg-teal-50 rounded-md transition-colors"
-      >
-        News
-      </a>
     </nav>
   );
 }
@@ -96,12 +90,6 @@ function MobileMenu({ path }: { path: string }) {
               ))}
             </div>
           ))}
-          <a
-            href="/news"
-            className="block px-4 py-2 text-sm font-medium text-slate-800 border-t border-slate-100 mt-2 pt-3"
-          >
-            News
-          </a>
         </div>
       )}
     </div>
