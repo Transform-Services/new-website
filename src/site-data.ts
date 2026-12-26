@@ -65,6 +65,6 @@ export const IMG = {
 };
 
 export const TAGLINE =
-  'Agile Coaching, Design Thinking, Product Management and Market Analysis services for your technology teams and organization.';
+  'Technology advisory and migration services for C-Stores and Fuel using agentic AI for transformational business outcomes.';
 
 export const COPYRIGHT = 'Copyright (c) 2014-2026 Transform Services LLC - All Rights Reserved.';

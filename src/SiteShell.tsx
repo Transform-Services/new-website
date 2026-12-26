@@ -131,7 +131,7 @@ export function SiteShell({ path, children }: { path: string; children: React.Re
               <TslLogo className="h-14 w-56" />
             </Link>
             <div className="flex flex-col sm:flex-row sm:items-center gap-4 sm:gap-8 pb-1">
-              <p className="text-sm text-slate-500 max-w-md leading-relaxed">{TAGLINE}</p>
+              <p className="text-sm text-slate-500 max-w-xl leading-relaxed">{TAGLINE}</p>
               <a
                 href={`mailto:${EMAIL}`}
                 className="flex items-center gap-2 text-sm font-medium text-teal-700 hover:text-teal-800 whitespace-nowrap"
