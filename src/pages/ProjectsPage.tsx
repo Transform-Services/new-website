@@ -8,7 +8,7 @@ const PROJECTS = [
     img: IMG.kanban,
     alt: 'Agile task board',
     title: 'Agile PM',
-    text: 'Joining product managers and marketing specialists with the scrum methods used by the development team, to increase the overall effectiveness of the client’s agile processes.',
+    text: 'Using Kanban as the basis for quick learning and iteration with Agentic AI processes to achieve business outcomes.',
   },
   {
     href: '/ideation-process',
