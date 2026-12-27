@@ -9,7 +9,7 @@ export function ContactPage() {
       <div className="space-y-5 text-slate-700 leading-relaxed max-w-3xl">
         <p>
           Transform Services serves clients across the United States and Canada. We eat our own dog
-          food and so we are an agile, cloud services based company located in the Raleigh, NC area.
+          food and so we are an agentic AI services run company located in the Atlanta, GA.
         </p>
         <p>
           We welcome the chance to enter into a dialog with you and your organization as to your
@@ -30,7 +30,7 @@ export function ContactPage() {
         </div>
         <div className="flex items-center gap-3 bg-white rounded-xl ring-1 ring-slate-200 p-5">
           <MapPin className="h-5 w-5 text-teal-700 shrink-0" />
-          <span className="text-sm font-medium text-slate-700">Raleigh, NC area</span>
+          <span className="text-sm font-medium text-slate-700">Atlanta, GA</span>
         </div>
       </div>
     </div>
