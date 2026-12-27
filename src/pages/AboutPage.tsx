@@ -8,9 +8,13 @@ export function AboutPage() {
       <section className="space-y-5 text-slate-700 leading-relaxed">
         <h2 className="text-xl font-semibold text-teal-700">Mission</h2>
         <p>
-          Transform Services LLC provides management consulting and related professional services to
-          help small and medium sized businesses achieve transformational results.
+          Transform Services LLC provides consulting and technical services in these business areas:
         </p>
+        <ul>
+          <li>Technical and migration asssessments for C-Store POS, Fuel and Store systems.</li>
+          <li>C-Store Loyalty and Mobile strategies and integration projects.</li>
+          <li>Applying Agentic AI to business and technical problems.</li>
+        </ul>
       </section>
       <section className="mt-10 grid sm:grid-cols-4 gap-8">
         <img
