@@ -60,8 +60,7 @@ export const IMG = {
     'https://images.pexels.com/photos/38058755/pexels-photo-38058755.jpeg?auto=compress&cs=tinysrgb&h=650&w=940',
   carTrack:
     'https://images.pexels.com/photos/38160273/pexels-photo-38160273.jpeg?auto=compress&cs=tinysrgb&h=650&w=940',
-  portrait:
-    'https://images.pexels.com/photos/8729932/pexels-photo-8729932.jpeg?auto=compress&cs=tinysrgb&h=650&w=940',
+  portrait: '/robert-usner.jpg',
 };
 
 export const TAGLINE =
