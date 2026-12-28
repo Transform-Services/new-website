@@ -10,7 +10,7 @@ export function AboutPage() {
         <p>
           Transform Services LLC provides consulting and technical services in these business areas:
         </p>
-        <ul style="list-style-type:circle; margin-top=0" >
+        <ul className="list-[circle] mt-0 pl-6 space-y-1">
           <li>Technical and migration asssessments for C-Store POS, Fuel and Store systems.</li>
           <li>C-Store Loyalty and Mobile strategies and integration projects.</li>
           <li>Applying Agentic AI to business and technical problems.</li>
