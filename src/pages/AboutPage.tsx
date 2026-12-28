@@ -10,7 +10,7 @@ export function AboutPage() {
         <p>
           Transform Services LLC provides consulting and technical services in these business areas:
         </p>
-        <ul>
+        <ul { style="list-style-type:circle"; margin-top=0 }>
           <li>Technical and migration asssessments for C-Store POS, Fuel and Store systems.</li>
           <li>C-Store Loyalty and Mobile strategies and integration projects.</li>
           <li>Applying Agentic AI to business and technical problems.</li>
@@ -20,7 +20,7 @@ export function AboutPage() {
         <img
           src={IMG.portrait}
           alt="Portrait of Robert Usner"
-          className="w-full h-72 object-cover object-[center_18%] rounded-2xl shadow sm:col-span-1"
+          className="w-full h-72 object-cover rounded-2xl shadow sm:col-span-1"
         />
         <div className="sm:col-span-3 space-y-4 text-slate-700 leading-relaxed">
           <h2 className="text-xl font-semibold text-teal-700">
