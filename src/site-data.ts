@@ -30,6 +30,13 @@ export const NAV = [
 export const EMAIL = 'robert@transform-services.com';
 
 export const IMG = {
+  brainstorm: '/Brainstorm.jpg',
+  AIGraphic: '/AI-Graphic.jpg',
+  POSPayPhone: '/POSPay-phone.jpg',
+  CFRForecourt: '/CFR-Forecourt.jpg',
+  payCardStore: '/PayCard-instore.jpg',
+  payPhoneStore: '/PayInStore-phone.jpg',
+  payPumpPhone: '/PAP-phone.jpg',
   meeting:
     'https://images.pexels.com/photos/7693692/pexels-photo-7693692.jpeg?auto=compress&cs=tinysrgb&h=650&w=940',
   meetingDocs:
