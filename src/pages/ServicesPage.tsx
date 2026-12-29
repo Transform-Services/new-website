@@ -5,21 +5,21 @@ import { IMG } from '../site-data';
 const SERVICES = [
   {
     href: '/cstore-pos-fuel-migrations',
-    img: IMG.kanban,
+    img: IMG.payCardStore,
     alt: 'Project plan board tracking a store systems migration',
     title: 'C-Store POS / Fuel Migrations',
-    text: 'Point-of-sale and fuel control system migrations for convenience store operators — planned and executed with minimal disruption to stores in operation.',
+    text: 'Point-of-sale and fuel system assessments and migrations for convenience store operators, vendors and major oils.',
   },
   {
     href: '/cstore-integrations-advising',
-    img: IMG.meetingDocs,
-    alt: 'Advisors reviewing integration architecture documents',
+    img: IMG.POSPayPhone,
+    alt: 'Phone, Payments and Loyalty Integrations',
     title: 'C-Store Integrations Advising',
-    text: 'Advice on integrating POS, fuel, back office, loyalty and payment systems across your convenience store technology stack.',
+    text: 'Advising and services for integrating POS, fuel, back office, loyalty and payment systems across your convenience store technology stack.',
   },
   {
     href: '/agentic-ai-business-transformation',
-    img: IMG.stickyWall,
+    img: IMG.AIGraphic,
     alt: 'Team collaborating on transformation planning',
     title: 'Agentic AI Business Transformation',
     text: 'Applying agentic AI to your business processes and workflows — from opportunity assessment through pilot, adoption and scale.',
