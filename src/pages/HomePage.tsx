@@ -5,14 +5,14 @@ import { IMG } from '../site-data';
 const PANELS = [
   {
     href: '/cstore-pos-fuel-migrations',
-    img: IMG.POSPayPhone,
+    img: IMG.payPumpPhone,
     alt: 'Pay at pump fueling with mobile',
     title: 'C-Store POS / Fuel Migrations',
-    text: 'Point-of-sale and fuel control system migrations for convenience store operators — executed with minimal disruption to stores in operation.',
+    text: 'Point-of-sale and fuel control system migration planning and assessments for convenience store operators, vendors and major oils.',
   },
   {
     href: '/cstore-integrations-advising',
-    img: IMG.PayPhoneStore,
+    img: IMG.payStorePhone,
     alt: 'Mobile Loyalty and Pay',
     title: 'C-Store Integrations',
     text: 'Advising and implementation for integrating POS, fuel, back office, loyalty and payment systems across your convenience store technology stack.',
