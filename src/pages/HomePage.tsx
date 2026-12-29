@@ -5,22 +5,22 @@ import { IMG } from '../site-data';
 const PANELS = [
   {
     href: '/cstore-pos-fuel-migrations',
-    img: IMG.kanban,
-    alt: 'Project plan board tracking a store systems migration',
+    img: IMG.POSPayPhone,
+    alt: 'Pay at pump fueling with mobile',
     title: 'C-Store POS / Fuel Migrations',
     text: 'Point-of-sale and fuel control system migrations for convenience store operators — executed with minimal disruption to stores in operation.',
   },
   {
     href: '/cstore-integrations-advising',
-    img: IMG.meetingDocs,
-    alt: 'Advisors reviewing integration architecture documents',
-    title: 'C-Store Integrations Advising',
-    text: 'Advice on integrating POS, fuel, back office, loyalty and payment systems across your convenience store technology stack.',
+    img: IMG.PayPhoneStore,
+    alt: 'Mobile Loyalty and Pay',
+    title: 'C-Store Integrations',
+    text: 'Advising and implementation for integrating POS, fuel, back office, loyalty and payment systems across your convenience store technology stack.',
   },
   {
     href: '/agentic-ai-business-transformation',
-    img: IMG.stickyWall,
-    alt: 'Team collaborating on transformation planning',
+    img: IMG.boardroom,
+    alt: 'End to end business and technology transformation',
     title: 'Agentic AI Business Transformation',
     text: 'Applying agentic AI to your business processes and workflows — from opportunity assessment through pilot, adoption and scale.',
   },
@@ -58,8 +58,8 @@ export function HomePage() {
         </div>
         <div className="lg:col-span-2">
           <img
-            src={IMG.boardroom}
-            alt="Business team collaborating in a strategy meeting"
+            src={IMG.CFRForecourt}
+            alt="Addressing all apsects of in store and forecourt operations"
             className="w-full h-72 lg:h-96 object-cover rounded-2xl shadow-lg"
           />
         </div>
