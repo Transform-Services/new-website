@@ -12,7 +12,7 @@ const PANELS = [
   },
   {
     href: '/cstore-integrations-advising',
-    img: IMG.payStorePhone,
+    img: IMG.payPhoneStore,
     alt: 'Mobile Loyalty and Pay',
     title: 'C-Store Integrations',
     text: 'Advising and implementation for integrating POS, fuel, back office, loyalty and payment systems across your convenience store technology stack.',
